@@ -80,7 +80,7 @@ body{
 @media(min-width:620px){.rooms{grid-template-columns:repeat(4,1fr)}}
 .room{
   position:relative;border:1px dashed var(--pink-line);border-radius:16px;
-  background:#fffdfe;padding:10px 10px 8px;min-height:96px;
+  background:#fffdfe;padding:10px 10px 8px;min-height:88px;
   display:flex;flex-direction:column;justify-content:flex-end;gap:2px;
   transition:border-color .3s, background .3s, transform .3s, box-shadow .3s;
   overflow:hidden;
@@ -115,7 +115,7 @@ body{
 @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
 .zzz{position:absolute;top:2px;right:2px;font-size:9px;color:#8b74d6;font-weight:800;letter-spacing:1px}
 
-.now-line{margin:12px 0 0;font-size:12.5px;color:#5d5261;text-align:center}
+.now-line{margin:12px 0 0;font-size:12px;color:#5d5261;text-align:center;text-wrap:balance}
 
 /* ── 히어로 ── */
 .hero{
@@ -128,7 +128,7 @@ body{
   background:radial-gradient(circle,rgba(255,255,255,.5),rgba(255,255,255,0) 68%)}
 .hero-kicker{margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
 .hero-title{margin:2px 0 6px;font-size:21px;letter-spacing:-.6px}
-.hero-desc{margin:0;font-size:13px;opacity:.94;max-width:34em}
+.hero-desc{margin:0;font-size:13px;opacity:.94;max-width:34em;text-wrap:balance}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;position:relative}
 .chip{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.35);
   border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:700;
