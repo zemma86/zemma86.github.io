@@ -6,7 +6,7 @@
 <title>젬젬 비서실</title>
 <meta name="description" content="젬젬이 오늘 어떤 일을 했는지 한눈에 보는 비서실 현황판">
 <meta property="og:title" content="젬젬 비서실">
-<meta property="og:description" content="오피스 맵 · 오늘의 발행 · 자동 루틴 · 응모 · 발리 특가 · 돈 관리">
+<meta property="og:description" content="오피스 맵 · 오늘의 브리핑 · 발행 · 성과판 · 응모 달력 · 치앙마이 D-day">
 <meta property="og:type" content="website">
 <meta property="og:image" content="icon-512.png">
 <meta name="theme-color" content="#fff3f7">
@@ -54,6 +54,33 @@
     <div id="todayChips" class="chips"></div>
   </section>
 
+  <!-- 오늘의 브리핑: 증시 + 날씨 -->
+  <section class="card" aria-labelledby="briefTitle">
+    <div class="card-head">
+      <h2 id="briefTitle">📈 아침 증시 · 오늘 날씨</h2>
+      <span class="badge badge-watch" id="briefStamp">11.30 07:00</span>
+    </div>
+    <div class="brief-grid">
+      <div class="brief-box">
+        <p class="brief-label">미국 증시 · 직전 거래일 종가</p>
+        <ul class="idx-list" id="marketList"></ul>
+        <p class="brief-note" id="marketNote"></p>
+      </div>
+      <div class="brief-box">
+        <p class="brief-label" id="wxPlace">광명 오늘 날씨</p>
+        <div class="wx-now">
+          <span class="wx-temp" id="wxTemp">–</span>
+          <span class="wx-cond" id="wxCond">–</span>
+        </div>
+        <ul class="wx-facts" id="wxFacts"></ul>
+      </div>
+    </div>
+    <p class="credit">
+      날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener"> Weather</a>
+      · 미세먼지 <a href="https://www.airkorea.or.kr/" target="_blank" rel="noopener">AirKorea · 한국환경공단</a>
+    </p>
+  </section>
+
   <!-- 오늘의 발행 -->
   <section class="card" aria-labelledby="pubTitle">
     <div class="card-head">
@@ -61,6 +88,27 @@
       <span class="badge badge-done" id="pubStamp">완료</span>
     </div>
     <div id="publish" class="list"></div>
+  </section>
+
+  <!-- 쇼츠·블로그 성과판 -->
+  <section class="card" aria-labelledby="perfTitle">
+    <div class="card-head">
+      <h2 id="perfTitle">🎬 쇼츠 · 블로그 성과판</h2>
+      <span class="badge badge-count" id="perfStamp">7편 누적</span>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi"><span class="kpi-num" id="kpiViews">–</span><span class="kpi-label">총 조회수</span></div>
+      <div class="kpi"><span class="kpi-num" id="kpiAvg">–</span><span class="kpi-label">편당 평균</span></div>
+      <div class="kpi"><span class="kpi-num" id="kpiBest">–</span><span class="kpi-label">최고 조회</span></div>
+    </div>
+    <p class="card-lead">조회수 순위예요. 막대는 1위 대비 비율.</p>
+    <ol class="rank" id="rankList"></ol>
+    <p class="credit" id="shortCredit"></p>
+
+    <div class="blog-block">
+      <p class="brief-label">네이버 블로그 <b>ejoymom</b> · 오늘 발행 2편</p>
+      <div id="blogToday" class="list"></div>
+    </div>
   </section>
 
   <!-- 자동 루틴 -->
@@ -82,6 +130,25 @@
     <ul id="entryList" class="mini-list"></ul>
   </section>
 
+  <!-- 경품 당첨 발표 달력 -->
+  <section class="card" aria-labelledby="calTitle">
+    <div class="card-head">
+      <h2 id="calTitle">🏆 경품 당첨 발표 달력</h2>
+      <span class="badge badge-count"><b id="calTotal">27</b>건 응모</span>
+    </div>
+    <div class="cal-next">
+      <div class="cal-next-txt">
+        <span class="cal-next-k">다음 일정</span>
+        <b id="calNextName">–</b>
+        <em id="calNextDate">–</em>
+      </div>
+      <span class="cal-next-d" id="calNextD">–</span>
+    </div>
+    <div class="cal-grid" id="calGrid" aria-hidden="true"></div>
+    <ul class="cal-list" id="calList"></ul>
+    <p class="note" id="calNote"></p>
+  </section>
+
   <!-- 발리 -->
   <section class="card" aria-labelledby="baliTitle">
     <div class="card-head">
@@ -99,6 +166,69 @@
       </div>
     </div>
     <p id="baliNote" class="note">아직 기준선에 닿은 특가가 없어 계속 지켜보는 중입니다.</p>
+  </section>
+
+  <!-- 치앙마이 한 달 살기 -->
+  <section class="card cm" aria-labelledby="cmTitle">
+    <div class="card-head">
+      <h2 id="cmTitle">🌴 치앙마이 한 달 살기</h2>
+      <span class="badge badge-live" id="cmBadge">2027.1.8 출발</span>
+    </div>
+    <div class="cm-dday">
+      <div class="cm-dday-main">
+        <span id="cmDday">D–</span>
+        <em id="cmDdaySub">출발까지</em>
+      </div>
+      <div class="cm-dday-meta">
+        <span>한 달 살이 · 가족 4인</span>
+        <span id="cmDdayWeeks"></span>
+      </div>
+    </div>
+    <div class="cm-weather">
+      <div class="cm-w-box">
+        <p class="brief-label">치앙마이 오늘</p>
+        <div class="wx-now">
+          <span class="wx-temp" id="cmTemp">–</span>
+          <span class="wx-cond" id="cmCond">–</span>
+        </div>
+        <ul class="wx-facts" id="cmFacts"></ul>
+      </div>
+      <div class="cm-w-box">
+        <p class="brief-label">원 · 바트 환율</p>
+        <div class="fx-main"><b id="fxKrw">–</b><span>1 THB</span></div>
+        <p class="fx-sub" id="fxSub"></p>
+        <p class="fx-sub" id="fxCash"></p>
+      </div>
+    </div>
+    <p class="brief-label cm-check-title">준비 체크리스트</p>
+    <ul class="checklist" id="cmCheck"></ul>
+    <p class="credit">
+      날씨 <a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener"> Weather</a>
+      · 환율 KB국민은행 고시 기준
+    </p>
+  </section>
+
+  <!-- 두 아이 맞춤 정보 -->
+  <section class="card kids" aria-labelledby="kidsTitle">
+    <div class="card-head">
+      <h2 id="kidsTitle">🧒 두 아이 맞춤 정보</h2>
+      <span class="badge badge-count">초등 저학년 딸 · 만 4세 아들</span>
+    </div>
+    <p class="card-lead">나이대만 적었어요. 이름·생일·학교는 이 페이지에 남기지 않습니다.</p>
+
+    <p class="brief-label kids-l">이번 주말 (12/5~12/6) · 광명</p>
+    <div id="kidsWeekend" class="kid-list"></div>
+
+    <p class="brief-label kids-l">이어서 · 신청하고 관람하기</p>
+    <div id="kidsNext" class="kid-list"></div>
+
+    <p class="brief-label kids-l">12월 건강 체크포인트</p>
+    <ul id="kidsHealth" class="health-list"></ul>
+    <p class="note">개인 검진 기록이 아니라 연령대 기준 안내예요. 실제 대상·시기는 건강in 또는 예방접종도우미에서 확인하세요.</p>
+
+    <p class="brief-label kids-l">아이와 함께 응모·참여 중</p>
+    <ul id="kidsEvents" class="mini-list"></ul>
+    <p class="credit">정보 확인 2026.11.30 · 광명시 · 광명문화재단 · 질병관리청 · 국민건강보험공단 공개 자료</p>
   </section>
 
   <!-- 돈 관리 -->
