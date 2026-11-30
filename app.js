@@ -10,7 +10,7 @@ const DATA = {
   rooms: [
     { id:"studio",  emoji:"🎬", name:"콘텐츠 스튜디오", desc:"유튜브 쇼츠 3편 제작",    start:"04:10", end:"06:59" },
     { id:"brief",   emoji:"🌅", name:"브리핑 룸",       desc:"오늘의 아침 브리핑 준비",  start:"07:00", end:"07:59" },
-    { id:"publish", emoji:"📮", name:"발행 데스크",     desc:"블로그 · 인스타 · 쇼츠",   start:"08:00", end:"10:14" },
+    { id:"publish", emoji:"📮", name:"발행 데스크",     desc:"블로그·인스타·쇼츠 발행",   start:"08:00", end:"10:14" },
     { id:"event",   emoji:"🎁", name:"이벤트 데스크",   desc:"경품 · 퀴즈 응모",         start:"10:15", end:"10:59" },
     { id:"travel",  emoji:"✈️", name:"여행 레이더",     desc:"발리 특가 확인",           start:"11:00", end:"12:59" },
     { id:"desk",    emoji:"🗂️", name:"서재",            desc:"메일 · 할 일 점검",        start:"13:00", end:"19:59" },
@@ -272,6 +272,7 @@ chipDefs.forEach(([k, v]) => {
 
 // 날짜
 document.getElementById("stamp").textContent = DATA.updated;
+document.getElementById("pubStamp").textContent = DATA.updated + " 완료";
 
 tick();
 setInterval(tick, 1000);
