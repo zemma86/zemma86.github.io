@@ -4,7 +4,7 @@
    개인정보(이름·연락처·주소·카드 금액)는 절대 넣지 마세요.
    ────────────────────────────────────────────────────────── */
 const DATA = {
-  updated: "2026.11.30",
+  updated: "2026.12.01",
 
   // 오피스 구역 — start/end 는 한국 시간(HH:MM)
   rooms: [
@@ -32,47 +32,50 @@ const DATA = {
   // 오늘의 발행
   publish: [
     { kind:"유튜브 쇼츠", emoji:"🎬", items:[
-      { title:"1948년 해변에 죽은 남자, 74년 만에 밝혀진 정체 (실화)", meta:"30.3초", url:"https://youtube.com/shorts/RCXauMFzDEA" },
-      { title:"배 밑창이 빨간 이유부터 크라카토아의 소리까지, 상식 3가지", meta:"30.4초", url:"https://youtube.com/shorts/hp4H5CBlc5k" },
-      { title:"러블리즈 '아츄'가 울린 결혼식…곽시양·유지애 비하인드", meta:"30.6초", url:"https://youtube.com/shorts/T4CfjB4RMBQ" }
+      { title:"선원 10명이 사라진 유령선, 12년 뒤 드러난 정체 (실화)", meta:"27.6초 · 조회 1,249", url:"https://youtube.com/shorts/94kipK34dLk" },
+      { title:"금붕어 3초 기억력·혀 맛 지도·번개, 전부 거짓이었습니다", meta:"27.0초 · 조회 874", url:"https://youtube.com/shorts/N-jpRbVNiRE" },
+      { title:"갓세븐 마크 깜짝 결혼 발표…신부는 공개되지 않았다", meta:"27.5초 · 조회 1,260", url:"https://youtube.com/shorts/V-vuSd9xzeE" }
     ]},
     { kind:"네이버 블로그", emoji:"✍️", items:[
-      { title:"[11월 30일 오늘의 이슈] \"황당할 정도로 떨어진다\"…이재명이 꺼낸 '집 사는 카드'", meta:"08:38 발행", url:"https://blog.naver.com/ejoymom/224497709540" },
-      { title:"[11월 30일 연예 핫이슈] \"성관계 시도는 인정\" 남경주 오늘 결말…'보검매직컬2' 통편집까지", meta:"09:02 발행", url:"https://blog.naver.com/ejoymom/224497713527" }
+      { title:"[12월 1일 오늘의 이슈] \"6% 폭등\" 5,221 찍은 날, 한덕수는 징역 3년…하루에 다 터진 10가지", meta:"08:05 발행", url:"https://blog.naver.com/ejoymom/224499221164" },
+      { title:"[12월 1일 연예 핫이슈] 남경주 결국 실형…새벽 1시까지 15시간 재판, 오늘 연예계 10가지", meta:"08:11 발행", url:"https://blog.naver.com/ejoymom/224499224000" }
     ]},
     { kind:"인스타그램", emoji:"📸", items:[
-      { title:"오늘 아침 핫이슈 카드뉴스 5선", meta:"07:44 게시", url:"https://www.instagram.com/p/DgV7p9Lj6hr/" }
+      { title:"김정은 방중 · 코스피 6% 폭등, 오늘 아침 카드뉴스 5선", meta:"07:47 게시", url:"https://www.instagram.com/p/DgYgm0mCGDS/" }
     ]}
   ],
 
   // 쇼츠 성과 (유튜브 공개 화면 기준)
   shorts: {
     channel:"@joytube2026",
-    asOf:"2026.11.30 14:05",
+    asOf:"2026.12.01 08:20",
     items:[
-      { id:"lDBmVfU7QlI", title:"알카트라즈 탈옥 51년 뒤 도착한 편지…셋 다 살아 있었다? (실화)", views:1617, likes:8, day:"11/29", cat:"미스터리" },
-      { id:"PcN0pmGc1RM", title:"심해에서 잡힌 '괴물'의 소리, 8년 뒤 밝혀진 정체 (실화)", views:1551, likes:7, day:"11/28", cat:"미스터리" },
-      { id:"aOBv81LMX30", title:"우주에서 온 1.337초 신호, '작은 초록 인간'의 정체 (실화)", views:1348, likes:8, day:"11/29", cat:"미스터리" },
-      { id:"hp4H5CBlc5k", title:"배 밑창이 빨간 이유부터 크라카토아의 소리까지, 상식 3가지", views:1195, likes:5, day:"11/30", cat:"생활상식" },
-      { id:"Atq8vlyq4aY", title:"바나나는 나무가 아니다? 알고 보면 놀라운 상식 3가지", views:771, likes:8, day:"11/29", cat:"생활상식" },
-      { id:"RCXauMFzDEA", title:"1948년 해변에 죽은 남자, 74년 만에 밝혀진 정체 (실화)", views:255, likes:1, day:"11/30", cat:"미스터리" },
-      { id:"T4CfjB4RMBQ", title:"러블리즈 '아츄'가 울린 결혼식…곽시양·유지애 비하인드", views:16, likes:0, day:"11/30", cat:"연예" }
+      { id:"lDBmVfU7QlI", title:"알카트라즈 탈옥 51년 뒤 도착한 편지…셋 다 살아 있었다? (실화)", views:1938, likes:8, day:"11/29", cat:"미스터리" },
+      { id:"PcN0pmGc1RM", title:"심해에서 잡힌 '괴물'의 소리, 8년 뒤 밝혀진 정체 (실화)", views:1639, likes:7, day:"11/28", cat:"미스터리" },
+      { id:"aOBv81LMX30", title:"우주에서 온 1.337초 신호, '작은 초록 인간'의 정체 (실화)", views:1347, likes:8, day:"11/29", cat:"미스터리" },
+      { id:"hp4H5CBlc5k", title:"배 밑창이 빨간 이유부터 크라카토아의 소리까지, 상식 3가지", views:1270, likes:5, day:"11/30", cat:"생활상식" },
+      { id:"V-vuSd9xzeE", title:"갓세븐 마크 깜짝 결혼 발표…신부는 공개되지 않았다", views:1260, likes:6, day:"12/1", cat:"연예" },
+      { id:"94kipK34dLk", title:"선원 10명이 사라진 유령선, 12년 뒤 드러난 정체 (실화)", views:1249, likes:4, day:"12/1", cat:"미스터리" },
+      { id:"N-jpRbVNiRE", title:"금붕어 3초 기억력·혀 맛 지도·번개, 전부 거짓이었습니다", views:874, likes:2, day:"12/1", cat:"생활상식" },
+      { id:"RCXauMFzDEA", title:"1948년 해변에 죽은 남자, 74년 만에 밝혀진 정체 (실화)", views:829, likes:6, day:"11/30", cat:"미스터리" },
+      { id:"Atq8vlyq4aY", title:"바나나는 나무가 아니다? 알고 보면 놀라운 상식 3가지", views:800, likes:9, day:"11/29", cat:"생활상식" },
+      { id:"T4CfjB4RMBQ", title:"러블리즈 '아츄'가 울린 결혼식…곽시양·유지애 비하인드", views:96, likes:1, day:"11/30", cat:"연예" }
     ]
   },
 
   // 오늘 블로그 2편 요약
   blogToday: [
-    { no:"1", title:"11월 30일 오늘의 이슈 10", meta:"08:38 발행",
-      points:["대통령이 꺼낸 '집 사는 카드' — 공공 매입 검토","11월 코스피 16.1% 급락 · 시총 800조 원 증발","오늘 전국법관대표회의 · '조희대 탄핵' 입장"],
-      url:"https://blog.naver.com/ejoymom/224497709540" },
-    { no:"2", title:"11월 30일 연예 핫이슈 10", meta:"09:02 발행",
-      points:["남경주 오늘 국민참여재판 결론","'보검매직컬2' 고경표 통편집","이장언 라이브웍스 대표 별세"],
-      url:"https://blog.naver.com/ejoymom/224497713527" }
+    { no:"1", title:"12월 1일 오늘의 이슈 10", meta:"08:05 발행",
+      points:["코스피 6.21% 급등 5,221.17 마감 · 매수 사이드카","한덕수 1심 징역 3년 · 정진석·김주현 각 2년","김정은 첫 중국 국빈방문 발표 · 12/3 귀환 전망"],
+      url:"https://blog.naver.com/ejoymom/224499221164" },
+    { no:"2", title:"12월 1일 연예 핫이슈 10", meta:"08:11 발행",
+      points:["남경주 1심 징역 1년 6개월 실형 · 배심원 만장일치","태연 정규 4집 '언스페셜' · AI 가수 머무르 3주 연속 1위","뮤지컬 배우 이진우 12월 결혼"],
+      url:"https://blog.naver.com/ejoymom/224499224000" }
   ],
 
   // 경품·퀴즈 응모
   entries: {
-    today: 7,
+    today: 0,
     total: 27,
     samples: [
       { name:"개인정보 보호 유형 테스트", prize:"커피 교환권 1,000명" },
@@ -104,8 +107,8 @@ const DATA = {
   // 치앙마이 한 달 살기
   chiangmai: {
     departure:"2027-01-08",
-    weather:{ now:"26°", cond:"흐림", feels:"체감 27°", high:"28°", low:"18°", rain:"0%", uv:"자외선 5" },
-    fx:{ krw:"39.29원", per100:"100 THB ≈ 3,929원", base:"KB 매매기준율 39.28원", cash:"현찰 살 때 41.62원", asOf:"2026.11.30 13:58" },
+    weather:{ now:"19°", cond:"대체로 흐림", feels:"체감 20°", high:"28°", low:"19°", rain:"0%", uv:"자외선 5" },
+    fx:{ krw:"39.13원", per100:"100 THB ≈ 3,913원", base:"KB 매매기준율 39.13원", cash:"현찰 살 때 41.46원", asOf:"2026.12.01 07:57" },
     checklist:[
       "항공권 발권 · 좌석 지정 확인",
       "한 달 숙소 예약 확정",
@@ -118,7 +121,8 @@ const DATA = {
 
   // 두 아이 맞춤 정보 (연령대만 표기 · 개인정보 금지)
   kids: {
-    asOf:"2026.11.30",
+    asOf:"2026.12.01",
+    weekendNote:"12/5(토) 비 예보 83% · 12/6(일) 비 91% — 이번 주말은 실내 공연·전시로 골랐어요.",
     weekend:[
       { day:"12/5 (토)", title:"루돌프와 산타클로스", place:"광명극장 (하안동)",
         time:"14:00 · 16:00 · 18:30", fee:"전석 40,000원", note:"55분 · 24개월 이상부터 관람",
@@ -143,7 +147,7 @@ const DATA = {
     ],
     health:[
       { who:"만 4세", t:"영유아 건강검진 7차 (생후 54~60개월)",
-        d:"이번 달부터 대상 · 구강검진은 54~65개월. 문진표·발달선별검사(K-DST)는 건강in 또는 The건강보험 앱에서 미리 작성" },
+        d:"이번 달부터 대상 · 올해 안에 마치면 좋아요. 구강검진은 54~65개월. 문진표·발달선별검사(K-DST)는 건강in 또는 The건강보험 앱에서 미리 작성" },
       { who:"만 4세", t:"4~6세 추가접종 3종 확인",
         d:"DTaP 5차 · 폴리오 4차 · MMR 2차 (일본뇌염 불활성화 4차는 만 6세)" },
       { who:"초등 저학년", t:"학생 구강검진",
@@ -160,25 +164,27 @@ const DATA = {
 
   // 아침 브리핑 (증시 · 날씨)
   morning: {
-    asOf:"11.30 07:00",
-    marketNote:"주말 휴장 · 직전 11/27(금) 종가 기준, 뉴욕장은 오늘 밤 재개",
+    asOf:"12.01 08:00",
+    marketNote:"11/30(월) 마감 기준 · 11월 한 달 S&P 500 -3.1% · 나스닥 -3.8%",
     market: [
-      { name:"S&P 500", value:"7,297.49", chg:1.60 },
-      { name:"나스닥",   value:"24,129.50", chg:2.31 }
+      { name:"S&P 500", value:"7,344.73", chg:0.65 },
+      { name:"나스닥",   value:"24,479.21", chg:1.45 }
     ],
     weather: {
       place:"광명 오늘 날씨",
-      now:"15°", cond:"흐림", feels:"체감 10°", high:"15°", low:"4°",
-      wind:"남서 19km/h", rain:"강수 0%",
-      pm10:{ v:30, g:"좋음" }, pm25:{ v:12, g:"좋음" }, station:"철산동 측정소 · 13:00"
+      now:"7°", cond:"구름 조금", feels:"체감 7°", high:"12°", low:"4°",
+      wind:"북서 7km/h", rain:"강수 0%",
+      pm10:{ v:116, g:"나쁨" }, pm25:{ v:49, g:"나쁨" }, station:"소하동 측정소 · 08:00"
     }
   },
 
   // 열린 할 일
   todos: [
-    { t:"모브네일 협찬 후기", d:"사진 15장으로 임시저장 완료 · 발행 여부만 남음" },
-    { t:"구몬 해지 안내", d:"탈퇴 방법 확인이 필요해요" },
-    { t:"알라딘 US", d:"오늘(11/30) 신규 주문 마감" }
+    { t:"만료 기프티콘 2건 환불", d:"오늘 오전 10:30에 배스킨라빈스·푸라닭 고객센터로 전화해 환불·연장 진행" },
+    { t:"둘째 7차 영유아검진", d:"12/07 10:00 알림 예약 · 예약 없이 갈 수 있는 병원 확인이 남음" },
+    { t:"모브네일 협찬 후기", d:"사진 15장으로 임시저장 완료 · 공개 발행 여부만 남음" },
+    { t:"구몬 해지", d:"앱에서 직접 해지하거나 고객센터 안내가 필요해요" },
+    { t:"갤럭시 S26 울트라 시세", d:"42만 원 이하로 내려오면 바로 알려드려요" }
   ]
 };
 
@@ -371,8 +377,10 @@ DATA.routine.forEach(r => {
 });
 
 // 응모
-document.getElementById("entryToday").textContent = DATA.entries.today;
 document.getElementById("entryTotal").textContent = DATA.entries.total;
+document.getElementById("entryLead").textContent =
+  (DATA.entries.today > 0 ? "오늘 " + DATA.entries.today + "건 접수 완료" : "오늘은 10:15부터 응모") +
+  " · 누적 " + DATA.entries.total + "건 · 비용 없는 공공기관·지자체 이벤트만 골라 응모합니다.";
 const eEl = document.getElementById("entryList");
 DATA.entries.samples.forEach(s => {
   const li = el("li");
@@ -606,6 +614,9 @@ function kidCard(k){
 }
 const kwEl = document.getElementById("kidsWeekend");
 DATA.kids.weekend.forEach(k => kwEl.appendChild(kidCard(k)));
+if (DATA.kids.weekendNote){
+  document.getElementById("kidsWeekendNote").textContent = DATA.kids.weekendNote;
+}
 const knEl = document.getElementById("kidsNext");
 DATA.kids.next.forEach(k => knEl.appendChild(kidCard(k)));
 

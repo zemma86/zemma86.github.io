@@ -14,7 +14,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
-<link rel="stylesheet" href="style.css?v=20261130">
+<link rel="stylesheet" href="style.css?v=20261201">
 </head>
 <body>
 <div class="wrap">
@@ -58,7 +58,7 @@
   <section class="card" aria-labelledby="briefTitle">
     <div class="card-head">
       <h2 id="briefTitle">📈 아침 증시 · 오늘 날씨</h2>
-      <span class="badge badge-watch" id="briefStamp">11.30 07:00</span>
+      <span class="badge badge-watch" id="briefStamp">12.01 08:00</span>
     </div>
     <div class="brief-grid">
       <div class="brief-box">
@@ -126,7 +126,7 @@
       <h2 id="entryTitle">경품 · 퀴즈 응모</h2>
       <span class="badge badge-count"><b id="entryTotal">27</b>건 누적</span>
     </div>
-    <p class="card-lead">오늘 <b id="entryToday">7</b>건 접수 마감 · 비용 없는 공공기관·지자체 이벤트만 골라 응모합니다.</p>
+    <p class="card-lead" id="entryLead">오늘은 10:15부터 응모 · 누적 27건 · 비용 없는 공공기관·지자체 이벤트만 골라 응모합니다.</p>
     <ul id="entryList" class="mini-list"></ul>
   </section>
 
@@ -165,7 +165,7 @@
         <span class="route-value">직항 <b>3,566,600원</b><em>전체 최저 1,763,600원 (익일 도착)</em></span>
       </div>
     </div>
-    <p id="baliNote" class="note">아직 기준선에 닿은 특가가 없어 계속 지켜보는 중입니다.</p>
+    <p id="baliNote" class="note">11/30 확인 결과 변동 없음 · 아직 기준선에 닿은 특가가 없어 계속 지켜보는 중입니다.</p>
   </section>
 
   <!-- 치앙마이 한 달 살기 -->
@@ -218,6 +218,7 @@
 
     <p class="brief-label kids-l">이번 주말 (12/5~12/6) · 광명</p>
     <div id="kidsWeekend" class="kid-list"></div>
+    <p class="note" id="kidsWeekendNote"></p>
 
     <p class="brief-label kids-l">이어서 · 신청하고 관람하기</p>
     <div id="kidsNext" class="kid-list"></div>
@@ -228,7 +229,7 @@
 
     <p class="brief-label kids-l">아이와 함께 응모·참여 중</p>
     <ul id="kidsEvents" class="mini-list"></ul>
-    <p class="credit">정보 확인 2026.11.30 · 광명시 · 광명문화재단 · 질병관리청 · 국민건강보험공단 공개 자료</p>
+    <p class="credit">정보 확인 2026.12.01 · 광명시 · 광명문화재단 · 질병관리청 · 국민건강보험공단 공개 자료</p>
   </section>
 
   <!-- 돈 관리 -->
@@ -258,7 +259,7 @@
   <footer class="foot">
     <p><b>젬젬 비서실</b>은 젬젬이 직접 관리하는 공개 현황판입니다.</p>
     <p>이름·연락처·주소·카드 금액 같은 개인정보는 이 페이지에 담지 않습니다.</p>
-    <p class="stamp">마지막 정리 <span id="stamp">2026.11.30</span> · 한국 시간 기준</p>
+    <p class="stamp">마지막 정리 <span id="stamp">2026.12.01</span> · 한국 시간 기준</p>
   </footer>
 
 </div>
@@ -283,6 +284,6 @@
   </defs>
 </svg>
 
-<script src="app.js?v=20261130b"></script>
+<script src="app.js?v=20261201"></script>
 </body>
 </html>
