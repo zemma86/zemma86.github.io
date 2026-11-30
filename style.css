@@ -236,8 +236,9 @@ body{
 .rank-no{font-size:10.5px;font-weight:900;color:#b196a5;text-align:center}
 .rank-no.top{color:var(--pink-deep)}
 .rank-mid{min-width:0}
-.rank-title{display:block;font-size:12px;font-weight:700;line-height:1.35;color:#3b3140;
-  text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+  font-size:12px;font-weight:700;line-height:1.35;color:#3b3140;
+  text-decoration:none;overflow:hidden}
 .rank-title:hover{color:var(--pink-deep)}
 .rank-bar{display:block;height:5px;border-radius:3px;background:#f6eef2;margin:4px 0 3px;overflow:hidden}
 .rank-bar i{display:block;height:100%;border-radius:3px;
