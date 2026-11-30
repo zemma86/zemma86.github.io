@@ -489,7 +489,9 @@ document.getElementById("calTotal").textContent = DATA.entries.total;
 
 // 다음 일정 (오늘 이후 가장 가까운 날짜)
 const dated = DATA.giveaway.dated.slice().sort((a,b) => a.date < b.date ? -1 : 1);
-const next = dated.find(x => daysUntil(x.date) >= 0) || dated[dated.length - 1];
+// "다음 일정"은 당첨 발표를 우선, 없으면 가장 가까운 일정
+const nextWin = dated.find(x => x.kind === "win" && daysUntil(x.date) >= 0);
+const next = nextWin || dated.find(x => daysUntil(x.date) >= 0) || dated[dated.length - 1];
 document.getElementById("calNextName").textContent = next.label;
 document.getElementById("calNextDate").textContent = dateKo(next.date) + " · " + next.prize;
 document.getElementById("calNextD").textContent = ddayLabel(next.date);
