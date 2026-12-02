@@ -4,7 +4,7 @@
    개인정보(이름·연락처·주소·카드 금액)는 절대 넣지 마세요.
    ────────────────────────────────────────────────────────── */
 const DATA = {
-  updated: "2026.12.02",
+  updated: "2026.12.03",
 
   // 오피스 구역 — start/end 는 한국 시간(HH:MM)
   rooms: [
@@ -32,71 +32,77 @@ const DATA = {
   // 오늘의 발행
   publish: [
     { kind:"유튜브 쇼츠", emoji:"🎬", items:[
-      { title:"16년 쫓은 여성 연쇄살인범, 정체는 면봉 공장 직원 (실화)", meta:"30.7초 · 조회 700", url:"https://youtube.com/shorts/yEOADA5TsWo" },
-      { title:"전자레인지에 포도 두 알, 진짜 불이 붙습니다 (상식 3가지)", meta:"30.8초 · 조회 430", url:"https://youtube.com/shorts/5eQe8wp4JwM" },
-      { title:"김우빈이 아내 신민아를 '나비에'라 부른다…재혼 황후 3일 만에 세운 기록", meta:"27.7초 · 조회 1,343", url:"https://youtube.com/shorts/5QWKvwZ4y9o" }
+      { title:"세 번의 DNA 검사, 전부 '엄마가 아니다'…반전은 그녀 몸속에 (실화)", meta:"26.1초 · 조회 28", url:"https://youtube.com/shorts/x-io6C6yfzs" },
+      { title:"사하라 사막 밑에서 고래 400구…지구 상식 3가지", meta:"28.3초 · 조회 760", url:"https://youtube.com/shorts/Y34UOaA0I1c" },
+      { title:"10년 열애인데 공식은 6년…하정우·차정원 청첩장 반전", meta:"26.2초 · 조회 1,068", url:"https://youtube.com/shorts/BAigWaDdBq0" }
     ]},
     { kind:"네이버 블로그", emoji:"✍️", items:[
-      { title:"[12월 2일 오늘의 이슈] \"요플레·투게더 또 인상\"…5,400 찍은 코스피, 아침 8시 물가 성적표에 쏠린 눈", meta:"07:48 발행", url:"https://blog.naver.com/ejoymom/224500713824" },
-      { title:"[12월 2일 연예 핫이슈] \"김우빈도 빠졌다\" 신민아 '나비에'…유준상·송승환 사과까지 하루 정리", meta:"07:58 발행", url:"https://blog.naver.com/ejoymom/224500718995" }
+      { title:"[12월 3일 오늘의 이슈] \"설·추석 상품권 5% 더 싸게\" 825조 확정…96세 버핏도 떠났다", meta:"07:52 발행", url:"https://blog.naver.com/ejoymom/224502156429" },
+      { title:"[12월 3일 연예 핫이슈] \"92년 역사 뒤집었다\" 전도연 아시아 최초…박보검 경고까지 하루 정리", meta:"07:53 발행", url:"https://blog.naver.com/ejoymom/224502159452" }
     ]},
     { kind:"인스타그램", emoji:"📸", items:[
-      { title:"이창동 '가능한 사랑' 고담어워즈 2관왕 외 4건", meta:"07:51 게시", url:"https://www.instagram.com/ejoymom/p/DgbF2CViD7U/" }
+      { title:"2027년 예산 825조 국회 통과 · 워런 버핏 별세 외 4건", meta:"07:49 게시", url:"https://www.instagram.com/p/DgdqeGgiMed/" }
     ]}
   ],
 
   // 쇼츠 성과 (유튜브 공개 화면 기준)
   shorts: {
     channel:"@joytube2026",
-    asOf:"2026.12.02 08:19",
+    asOf:"2026.12.03 08:20",
     items:[
-      { id:"lDBmVfU7QlI", title:"알카트라즈 탈옥 51년 뒤 도착한 편지…셋 다 살아 있었다? (실화)", views:2139, likes:8, day:"11/29", cat:"미스터리" },
-      { id:"PcN0pmGc1RM", title:"심해에서 잡힌 '괴물'의 소리, 8년 뒤 밝혀진 정체 (실화)", views:1681, likes:7, day:"11/28", cat:"미스터리" },
-      { id:"V-vuSd9xzeE", title:"갓세븐 마크 깜짝 결혼 발표…신부는 공개되지 않았다", views:1469, likes:7, day:"12/1", cat:"연예" },
-      { id:"aOBv81LMX30", title:"우주에서 온 1.337초 신호, '작은 초록 인간'의 정체 (실화)", views:1347, likes:8, day:"11/29", cat:"미스터리" },
-      { id:"5QWKvwZ4y9o", title:"김우빈이 아내 신민아를 '나비에'라 부른다…재혼 황후 3일 만에 세운 기록", views:1343, likes:8, day:"12/2", cat:"연예" },
-      { id:"94kipK34dLk", title:"선원 10명이 사라진 유령선, 12년 뒤 드러난 정체 (실화)", views:1295, likes:4, day:"12/1", cat:"미스터리" },
-      { id:"hp4H5CBlc5k", title:"배 밑창이 빨간 이유부터 크라카토아의 소리까지, 상식 3가지", views:1285, likes:5, day:"11/30", cat:"생활상식" },
-      { id:"N-jpRbVNiRE", title:"금붕어 3초 기억력·혀 맛 지도·번개, 전부 거짓이었습니다", views:1195, likes:2, day:"12/1", cat:"생활상식" },
-      { id:"RCXauMFzDEA", title:"1948년 해변에 죽은 남자, 74년 만에 밝혀진 정체 (실화)", views:1148, likes:8, day:"11/30", cat:"미스터리" },
-      { id:"Atq8vlyq4aY", title:"바나나는 나무가 아니다? 알고 보면 놀라운 상식 3가지", views:838, likes:9, day:"11/29", cat:"생활상식" },
-      { id:"yEOADA5TsWo", title:"16년 쫓은 여성 연쇄살인범, 정체는 면봉 공장 직원 (실화)", views:700, likes:3, day:"12/2", cat:"미스터리" },
-      { id:"5eQe8wp4JwM", title:"전자레인지에 포도 두 알, 진짜 불이 붙습니다 (상식 3가지)", views:430, likes:3, day:"12/2", cat:"생활상식" },
-      { id:"T4CfjB4RMBQ", title:"러블리즈 '아츄'가 울린 결혼식…곽시양·유지애 비하인드", views:225, likes:1, day:"11/30", cat:"연예" }
+      { id:"5QWKvwZ4y9o", title:"김우빈이 아내 신민아를 '나비에'라 부른다…재혼 황후 3일 만에 세운 기록", views:2359, likes:17, day:"12/2", cat:"연예" },
+      { id:"lDBmVfU7QlI", title:"알카트라즈 탈옥 51년 뒤 도착한 편지…셋 다 살아 있었다? (실화)", views:2168, likes:8, day:"11/29", cat:"미스터리" },
+      { id:"PcN0pmGc1RM", title:"심해에서 잡힌 '괴물'의 소리, 8년 뒤 밝혀진 정체 (실화)", views:1689, likes:7, day:"11/28", cat:"미스터리" },
+      { id:"V-vuSd9xzeE", title:"갓세븐 마크 깜짝 결혼 발표…신부는 공개되지 않았다", views:1590, likes:9, day:"12/1", cat:"연예" },
+      { id:"94kipK34dLk", title:"선원 10명이 사라진 유령선, 12년 뒤 드러난 정체 (실화)", views:1356, likes:4, day:"12/1", cat:"미스터리" },
+      { id:"aOBv81LMX30", title:"우주에서 온 1.337초 신호, '작은 초록 인간'의 정체 (실화)", views:1348, likes:8, day:"11/29", cat:"미스터리" },
+      { id:"hp4H5CBlc5k", title:"배 밑창이 빨간 이유부터 크라카토아의 소리까지, 상식 3가지", views:1291, likes:5, day:"11/30", cat:"생활상식" },
+      { id:"yEOADA5TsWo", title:"16년 쫓은 여성 연쇄살인범, 정체는 면봉 공장 직원 (실화)", views:1264, likes:3, day:"12/2", cat:"미스터리" },
+      { id:"N-jpRbVNiRE", title:"금붕어 3초 기억력·혀 맛 지도·번개, 전부 거짓이었습니다", views:1207, likes:2, day:"12/1", cat:"생활상식" },
+      { id:"RCXauMFzDEA", title:"1948년 해변에 죽은 남자, 74년 만에 밝혀진 정체 (실화)", views:1154, likes:8, day:"11/30", cat:"미스터리" },
+      { id:"5eQe8wp4JwM", title:"전자레인지에 포도 두 알, 진짜 불이 붙습니다 (상식 3가지)", views:1133, likes:7, day:"12/2", cat:"생활상식" },
+      { id:"BAigWaDdBq0", title:"10년 열애인데 공식은 6년…하정우·차정원 청첩장 반전", views:1068, likes:7, day:"12/3", cat:"연예" },
+      { id:"Atq8vlyq4aY", title:"바나나는 나무가 아니다? 알고 보면 놀라운 상식 3가지", views:841, likes:9, day:"11/29", cat:"생활상식" },
+      { id:"Y34UOaA0I1c", title:"사하라 사막 밑에서 고래 400구…지구 상식 3가지", views:760, likes:7, day:"12/3", cat:"생활상식" },
+      { id:"T4CfjB4RMBQ", title:"러블리즈 '아츄'가 울린 결혼식…곽시양·유지애 비하인드", views:236, likes:1, day:"11/30", cat:"연예" },
+      { id:"x-io6C6yfzs", title:"세 번의 DNA 검사, 전부 '엄마가 아니다'…반전은 그녀 몸속에 (실화)", views:28, likes:0, day:"12/3", cat:"미스터리" }
     ]
   },
 
   // 오늘 블로그 2편 요약
   blogToday: [
-    { no:"1", title:"12월 2일 오늘의 이슈 10", meta:"07:48 발행",
-      points:["코스피 4거래일 연속 상승 5,284.58 (+1.21%) · 외국인 9,251억 순매수","11월 수출 1,216억 4천만 달러 역대 최대 · 반도체가 51.8%","빙그레 요플레·투게더 최대 9.7% 인상 · 08시 11월 물가 발표"],
-      url:"https://blog.naver.com/ejoymom/224500713824" },
-    { no:"2", title:"12월 2일 연예 핫이슈 10", meta:"07:58 발행",
-      points:["신민아 '재혼 황후' 3일 만에 디즈니+ 역대 로컬 최다 시청 · 53개국 1위","스트레이키즈 K팝 최초 빌보드 '톱 앨범 세일즈 아티스트' 1위","유준상·송승환 남경주 탄원서 논란 공개 사과"],
-      url:"https://blog.naver.com/ejoymom/224500718995" }
+    { no:"1", title:"12월 3일 오늘의 이슈 10", meta:"07:52 발행",
+      points:["2027년 예산 825조 원 국회 통과 · 정부안보다 4조 1천억 순증","지역사랑상품권 국비 2조 5,600억 · 설·추석 10만 원에 5,000원 할인","11월 소비자물가 2.7% · 신선식품 -7.4%로 밥상물가 5년 만에 최대 하락"],
+      url:"https://blog.naver.com/ejoymom/224502156429" },
+    { no:"2", title:"12월 3일 연예 핫이슈 10", meta:"07:53 발행",
+      points:["전도연 NYFCC 여우주연상 아시아 최초 · 이창동·오정미 각본상 2관왕","AI 가수 머무르 '인기가요' 1위 · 지상파 첫 사례","박보검 항공권·호텔 정보 판매 경고 · '듄: 파트 3' 9일 연속 예매 1위"],
+      url:"https://blog.naver.com/ejoymom/224502159452" }
   ],
 
   // 경품·퀴즈 응모
   entries: {
     today: 0,
-    total: 38,
+    total: 48,
     samples: [
-      { name:"서울온(서울시 엠보팅) 만족도 조사", prize:"커피쿠폰 1,500명 · 12/7 마감" },
-      { name:"충남문화포털 이용자 만족도 조사", prize:"투썸 아메리카노 460명 · 12/13 마감" },
-      { name:"남양주시 연말 정산 이벤트", prize:"네이버페이 5,000원 40명 · 12/6 마감" },
-      { name:"개인정보 보호 유형 테스트", prize:"커피 교환권 1,000명 · 발표 12/7" }
+      { name:"식약처 튼튼먹거리 매장 설문 이벤트", prize:"편의점 5,000원 600명 · 12/4 마감" },
+      { name:"금산군 공식 SNS 만족도 조사", prize:"인삼 캘린더 200명 · 12/4 마감" },
+      { name:"질병관리청 건강 궁금증 톡", prize:"커피 2만 원 50명 · 12/9 마감" },
+      { name:"한국에너지정보문화재단 홍보 이벤트", prize:"맥북 네오·에어팟 프로3 등 313명 · 12/17 마감" }
     ]
   },
 
   // 경품 당첨 발표 달력
   giveaway: {
     calendarMonth:"2026-12",
-    pending: 32,
+    pending: 30,
     dated: [
-      { date:"2026-12-04", kind:"close", label:"경기도뉴스포털 만족도 조사 응모 마감", prize:"네이버페이 5,000원 · 400명" },
+      { date:"2026-12-04", kind:"close", label:"식약처·광진구·중앙사회서비스원·의정부시·금산군 마감", prize:"편의점·커피 쿠폰 등 · 5건" },
+      { date:"2026-12-06", kind:"close", label:"남양주시·서산시·부천시·경기관광공사 마감", prize:"네이버페이·커피 등 · 4건" },
       { date:"2026-12-07", kind:"win",   label:"개인정보 보호 유형 테스트 당첨 발표", prize:"커피 교환권 · 1,000명" },
       { date:"2026-12-07", kind:"close", label:"서울온 만족도 조사 응모 마감 18:00", prize:"커피쿠폰 · 1,500명" },
+      { date:"2026-12-09", kind:"win",   label:"경기관광공사 만족도 조사 당첨 발표", prize:"여기어때 5만 원 50명 외" },
       { date:"2026-12-13", kind:"use",   label:"로봇랜드 자유이용권 2매 사용 마감",   prize:"자유이용권 2매 · 500명" },
+      { date:"2026-12-17", kind:"close", label:"한국에너지정보문화재단 이벤트 마감", prize:"맥북 네오·에어팟 프로3 등 313명" },
       { date:"2026-12-25", kind:"close", label:"국민연금 OX 퀴즈 응모 마감",           prize:"편의점 기프티콘 · 15명" },
       { date:"2026-12-31", kind:"close", label:"국회예산정책처 12월 재정 퀴즈 마감",   prize:"12월 재정 퀴즈 · 제출 완료" }
     ]
@@ -105,15 +111,15 @@ const DATA = {
   // 발리 4박 5일
   bali: {
     target:"직항 320만 원 이하 · 당일 도착 경유 200만 원 이하",
-    direct:"3,425,400원",
-    lowest:"1,756,000원"
+    direct:"3,425,000원",
+    lowest:"1,751,600원"
   },
 
   // 치앙마이 한 달 살기
   chiangmai: {
     departure:"2027-01-08",
-    weather:{ now:"20°", cond:"흐림", feels:"체감 21°", high:"30°", low:"19°", rain:"0%", uv:"자외선 5" },
-    fx:{ krw:"39.35원", per100:"100 THB ≈ 3,935원", base:"수출입은행 12/01 고시 39.35원", cash:"현찰 살 때 41.71원", asOf:"2026.12.01 고시" },
+    weather:{ now:"19°", cond:"구름 조금", feels:"체감 19°", high:"30°", low:"19°", rain:"0%", uv:"자외선 6" },
+    fx:{ krw:"39.03원", per100:"100 THB ≈ 3,903원", base:"수출입은행 12/02 고시 39.03원", cash:"현찰 살 때 41.37원", asOf:"2026.12.02 고시" },
     checklist:[
       "항공권 발권 · 좌석 지정 확인",
       "한 달 숙소 예약 확정",
@@ -126,8 +132,8 @@ const DATA = {
 
   // 두 아이 맞춤 정보 (연령대만 표기 · 개인정보 금지)
   kids: {
-    asOf:"2026.12.02",
-    weekendNote:"12/5(토) 비 93% · 12/6(일) 비 96% — 이번 주말은 실내 공연·전시로 골랐어요.",
+    asOf:"2026.12.03",
+    weekendNote:"12/5(토) 비 97% · 12/6(일) 비 97% — 이번 주말은 실내 공연·체험으로 골랐어요.",
     weekend:[
       { day:"12/5 (토)", title:"루돌프와 산타클로스", place:"광명극장 (하안동)",
         time:"14:00 · 16:00 · 18:30", fee:"전석 40,000원", note:"55분 · 24개월 이상부터 관람",
@@ -135,6 +141,9 @@ const DATA = {
       { day:"12/5 (토)", title:"판타지 가족오페라 〈물의 아이〉", place:"광명시민회관 대공연장",
         time:"14:00", fee:"전석 20,000원", note:"80분 · 광명문화재단 주관",
         url:"https://www.culture.go.kr/localperform/amateur/perform/view.do?menuNo=400013&pblprfrSn=4327" },
+      { day:"12/5 (토)", title:"2026 광명문화가족한마당", place:"광명문화원",
+        time:"14:00~17:00", fee:"무료", note:"스토리박스·친환경 가방·자수 장식 만들기 체험 · 15:30 시상식·축하공연",
+        url:"http://www.gyunggijh.co.kr/news/articleView.html?idxno=783993" },
       { day:"주말 상시", title:"기획전 《비닐 리;뷰》", place:"광명업사이클아트센터",
         time:"화~일 10:00~18:00", fee:"무료", note:"해설 11·14·15·16시 · 월요일·공휴일 휴관",
         url:"https://upcycle.gm.go.kr/exhbtn/info.do?exhbtnSn=2611060001&key=2401110034" }
@@ -172,25 +181,25 @@ const DATA = {
 
   // 아침 브리핑 (증시 · 날씨)
   morning: {
-    asOf:"12.02 08:00",
-    marketNote:"12/1(화) 마감 · 3거래일 연속 상승 · 다우 50,935.33 (+0.22%) · 미 10년물 5.05%",
+    asOf:"12.03 08:00",
+    marketNote:"12/2(수) 마감 · S&P 500은 보합, 나스닥은 소폭 하락",
     market: [
-      { name:"S&P 500", value:"7,404.20", chg:0.81 },
-      { name:"나스닥",   value:"24,800.05", chg:1.31 }
+      { name:"S&P 500", value:"7,401.26", chg:-0.04 },
+      { name:"나스닥",   value:"24,689.01", chg:-0.45 }
     ],
     weather: {
       place:"광명 오늘 날씨",
-      now:"2°", cond:"구름 조금", feels:"체감 3°", high:"14°", low:"1°",
-      wind:"동 5km/h", rain:"강수 39% · 밤 비",
-      pm10:{ v:27, g:"좋음" }, pm25:{ v:13, g:"좋음" }, station:"소하동 측정소 · 07:00"
+      now:"10°", cond:"이슬비", feels:"체감 9°", high:"12°", low:"4°",
+      wind:"북서 8km/h", rain:"강수 93% · 하루 종일 비",
+      pm10:{ v:32, g:"보통" }, pm25:{ v:27, g:"보통" }, station:"철산동 측정소 · 08:00"
     }
   },
 
   // 열린 할 일
   todos: [
-    { t:"만료 기프티콘 2건 환불", d:"선물함에서 바코드 번호를 확인해 해피콘 접수 링크로 신청 · 푸라닭은 카톡 채널 상담으로 진행" },
+    { t:"기프티콘 2건 환불 마무리", d:"배스킨라빈스 9,100원은 90% 환불 접수 완료 · 입금만 확인하면 돼요 / 푸라닭 8,100원은 카톡 '스마트콘 고객센터' 문의 대기" },
     { t:"둘째 7차 영유아검진", d:"12/07(월) 10:00 알림 예약 · 예약 없이 갈 수 있는 병원 확인이 남음" },
-    { t:"모브네일 협찬 후기", d:"사진 15장으로 임시저장 완료 · 공개 발행 여부만 남음" },
+    { t:"회사 할 일 4건 (오늘)", d:"09:00~09:30 일정으로 등록 · 회의실 예약·비품·회의록·방문자수 정리" },
     { t:"구몬 해지", d:"앱에서 직접 해지하거나 고객센터 안내가 필요해요" },
     { t:"갤럭시 S26 울트라 시세", d:"42만 원 이하로 내려오면 바로 알려드려요" }
   ]
