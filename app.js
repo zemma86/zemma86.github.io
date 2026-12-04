@@ -38,8 +38,8 @@ const DATA = {
       { title:"돈 97%는 존재하지 않는다…당신을 설명하는 숫자 3개 (교양)", meta:"0:29 · 조회 348", url:"https://youtube.com/shorts/duSSlWYFEYo" }
     ]},
     { kind:"네이버 블로그", emoji:"✍️", items:[
-      { title:"[12월 5일 오늘의 이슈] \\\"단호히 반대\\\" 법원장 46명까지 나섰다…코스피 -5% 폭락한 하루 10가지", meta:"원고 전달 · 네이버 로그인 차단으로 발행 보류", url:"https://blog.naver.com/ejoymom" },
-      { title:"[12월 5일 연예 핫이슈] \\\"평생 함께\\\" 러블리즈 진도 결혼…결혼 릴레이에 전도연 새 기록까지, 오늘 연예계 10가지", meta:"원고 전달 · 네이버 로그인 차단으로 발행 보류", url:"https://blog.naver.com/ejoymom" }
+      { title:"[12월 5일 오늘의 이슈] \"단호히 반대\" 법원장 46명까지 나섰다…코스피 -5% 폭락한 하루 10가지", meta:"원고 전달 · 네이버 로그인 차단으로 발행 보류", url:"https://blog.naver.com/ejoymom" },
+      { title:"[12월 5일 연예 핫이슈] \"평생 함께\" 러블리즈 진도 결혼…결혼 릴레이에 전도연 새 기록까지, 오늘 연예계 10가지", meta:"원고 전달 · 네이버 로그인 차단으로 발행 보류", url:"https://blog.naver.com/ejoymom" }
     ]},
     { kind:"인스타그램", emoji:"📸", items:[
       { title:"윤석열 2심 징역 23년 · 법원장 46명 반발 · 코스피 -5% · 주말 폭우 외 1건", meta:"07:52 게시", url:"https://www.instagram.com/p/Dgi0iX7iG8X/" },
