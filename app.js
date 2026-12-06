@@ -39,7 +39,7 @@ const DATA = {
       { title:"[연말정산 미리보기] \"12월 18일에 닫힙니다\"…아이 둘 두면 카드 공제 100만 원 더", meta:"완성 원고·사진 3장 전달 · 네이버 로그인 차단으로 직접 발행", url:"https://blog.naver.com/ejoymom" }
     ]},
     { kind:"인스타그램", emoji:"📸", items:[
-      { title:"12월인데 눈이 아니라 우박…12월 7일 아침 뉴스 5가지 (캐러셀 7장)", meta:"19:00 예약 · 전체공개", url:"https://www.instagram.com/ejoymom/" }
+      { title:"12월인데 눈이 아니라 우박…12월 7일 아침 뉴스 5가지 (캐러셀 7장)", meta:"19:00 예약 · 전체공개 · 어제 릴스 137회", url:"https://www.instagram.com/ejoymom/" }
     ]}
   ],
 
