@@ -114,7 +114,7 @@ const DATA = {
   // 경품 당첨 발표 달력
   giveaway: {
     calendarMonth:"2026-12",
-    pending: 103,
+    pending: 105,
     dated:[
       { date:"2026-12-13", kind:"use", label:"로봇랜드 자유이용권 2매 사용 마감", prize:"자유이용권 2매 · 500명" },
       { date:"2026-12-13", kind:"close", label:"국무총리실·광산구·'모두의 카드'·부산항만·안양 10대뉴스·소방청 SNS 마감", prize:"네이버페이·배달앱·커피 · 6건" },
