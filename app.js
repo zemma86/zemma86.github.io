@@ -764,7 +764,7 @@ chipDefs.forEach(([k, v]) => {
 
 // 날짜
 document.getElementById("stamp").textContent = DATA.updated;
-document.getElementById("pubStamp").textContent = DATA.updated + " 완료";
+document.getElementById("pubStamp").textContent = DATA.updated + " 기준";
 
 renderDdays();
 tick();
