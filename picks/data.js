@@ -5,8 +5,11 @@
    kind = 상품 | 검색   · price = 게시 당시 원 가격(모르면 null)
 */
 window.PICKS_DATA = {
-  updated: "2026-12-29",
+  updated: "2026-12-30",
   items: [
+    {"date": "2026-12-30", "src": "shorts1", "title": "냉동실 성에, 칼로 긁으면 냉매 누설…불꽃만 튀어도 폭발 위험", "product": "아이스박스", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jS4vsdX7EO"},
+    {"date": "2026-12-30", "src": "shorts2", "title": "배구여제 김연경, MBC 연예대상 대상…유재석 10번째 대상은 무산", "product": "배구공", "kind": "검색", "cat": "연예·굿즈", "price": null, "code": "jS4xVqbcrc"},
+    {"date": "2026-12-30", "src": "reels", "title": "2027년 1월 1일 신정 여는 곳·닫는 곳 — 백화점 휴점 vs 대형마트·아울렛 영업시간", "product": "떡국떡", "kind": "검색", "cat": "먹거리", "price": null, "code": "jTcKdYHgjc"},
     {"date": "2026-12-29", "src": "shorts1", "title": "텀블러 갈색 얼룩, 때가 아니라 탄닌…산소계 표백제 30분이면 지운다", "product": "텀블러 세정제", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jRq3wtmE0G"},
     {"date": "2026-12-29", "src": "shorts2", "title": "북극성은 영원한 북극성이 아니다…4,800년 전엔 투반, 12,000년 뒤엔 베가", "product": "천체 망원경", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jRq7NGFIZ2"},
     {"date": "2026-12-29", "src": "reels", "title": "2027년 1월 겨울축제 5곳 — 평창송어·화천산천어·포천동장군·대관령눈꽃·태백산눈", "product": "겨울 방한템 (방한장갑)", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jRw5tMRKVM"},
