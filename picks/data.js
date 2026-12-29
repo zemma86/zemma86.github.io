@@ -1,0 +1,60 @@
+/* 조이맘 추천템 모음 · data.js
+   새 추천템은 items 맨 앞에 추가합니다(최신순).
+   code = 쿠팡파트너스 단축링크 https://link.coupang.com/a/{code} 의 뒷부분
+   src  = shorts1 | shorts2 | reels | blog
+   kind = 상품 | 검색   · price = 게시 당시 원 가격(모르면 null)
+*/
+window.PICKS_DATA = {
+  updated: "2026-12-29",
+  items: [
+    {"date": "2026-12-29", "src": "shorts1", "title": "텀블러 갈색 얼룩, 때가 아니라 탄닌…산소계 표백제 30분이면 지운다", "product": "텀블러 세정제", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jRq3wtmE0G"},
+    {"date": "2026-12-29", "src": "shorts2", "title": "북극성은 영원한 북극성이 아니다…4,800년 전엔 투반, 12,000년 뒤엔 베가", "product": "천체 망원경", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jRq7NGFIZ2"},
+    {"date": "2026-12-29", "src": "reels", "title": "2027년 1월 겨울축제 5곳 — 평창송어·화천산천어·포천동장군·대관령눈꽃·태백산눈", "product": "겨울 방한템 (방한장갑)", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jRw5tMRKVM"},
+    {"date": "2026-12-29", "src": "blog", "title": "뽁뽁이, 유리보다 창틀에 붙이면 훨씬 덜 샌다…창문 단열 5가지", "product": "창문 단열 뽁뽁이·문풍지", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jRxe1VVhsW"},
+    {"date": "2026-12-28", "src": "shorts1", "title": "에어프라이어 코팅, 수세미 1,000번에 금속 노출…프라이팬은 1만 번 버텼다", "product": "코멧 에어프라이어 종이호일 대형 23cm 150개입", "kind": "상품", "cat": "살림·청소", "price": 6990, "code": "jPL938yOoC"},
+    {"date": "2026-12-28", "src": "shorts2", "title": "45세 허경환, 결혼식도 정하기 전에 아빠 됐다…태명은 '콩이'", "product": "압소바 티노 딸랑이 6종 인형 치발기 세트", "kind": "상품", "cat": "육아·아이", "price": 35500, "code": "jPMe9QtPXw"},
+    {"date": "2026-12-28", "src": "reels", "title": "2027년 1월 1일 새해 해돋이 명소 5곳 — 서울 07:47, 아차산·하늘공원·인왕산·정동진·간절곶", "product": "코멧 포켓형 손난로 핫팩 100g 30개", "kind": "상품", "cat": "겨울·방한", "price": 8490, "code": "jPRnYGwZIO"},
+    {"date": "2026-12-27", "src": "shorts1", "title": "전자레인지 안쪽 기름때, 스파크·화재 위험…물 한 컵으로 닦는 법", "product": "전자레인지 덮개", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jN6dDf6AXA"},
+    {"date": "2026-12-27", "src": "shorts2", "title": "타이타닉이 가라앉던 밤 옆 10마일, 그 배는 오지 않았다", "product": "타이타닉", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jN6gkBlThc"},
+    {"date": "2026-12-27", "src": "reels", "title": "2027년 1월 1일부터 달라지는 제도 5가지 — 월급·연금·육아·세금·복지", "product": "2027 가계부", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jOb1uO9JRY"},
+    {"date": "2026-12-26", "src": "shorts1", "title": "세탁기 고무패킹, 락스 바르면 고무가 상합니다…LG·삼성 청소법", "product": "세탁기 고무패킹", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jMqOK1lJuK"},
+    {"date": "2026-12-26", "src": "shorts2", "title": "블랙핑크 리사 '애 낳고 싶다'…남편감은 아직 못 찾았다", "product": "블랙핑크 리사", "kind": "검색", "cat": "연예·굿즈", "price": null, "code": "jMqNhFL7f2"},
+    {"date": "2026-12-26", "src": "reels", "title": "12월 31일이면 사라지는 혜택 5가지 — 딱 5일 남았어요", "product": "구강관리", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jMwOLEL9Pg"},
+    {"date": "2026-12-25", "src": "shorts1", "title": "전기포트 물때, 철수세미로 긁으면 안 되는 이유…구연산 2큰술", "product": "구연산", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jKNoAy854S"},
+    {"date": "2026-12-25", "src": "shorts2", "title": "지구에서 크리스마스를 가장 먼저 맞는 섬…이름도 '크리스마스 섬'", "product": "세계 지도 퍼즐", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jKNuEzYsXA"},
+    {"date": "2026-12-25", "src": "reels", "title": "최강 한파 대비 5가지", "product": "수도 동파 보온재", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jKR7gIKZlk"},
+    {"date": "2026-12-25", "src": "blog", "title": "밤에 추워도 전기요금 걱정…전기매트 고르는 5가지, KC인증·표면온도 37℃·월 2,200원부터", "product": "전기매트", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jKSK38Sxzw"},
+    {"date": "2026-12-24", "src": "shorts1", "title": "주방 후드 필터, 과탄산소다에 담그면 검게 변합니다…알루미늄 필터", "product": "기름때 제거제", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jI7uchkiku"},
+    {"date": "2026-12-24", "src": "shorts2", "title": "1955년 산타 전화 한 통이 공군 방공망을 움직였다…NORAD 산타 추적", "product": "산타 모자", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jI7xHieqUC"},
+    {"date": "2026-12-24", "src": "reels", "title": "겨울방학 집콕, 보드게임 5가지", "product": "보드게임", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jJdbKW5w6K"},
+    {"date": "2026-12-23", "src": "shorts1", "title": "가습기 물통, 물만 채우면 안 됩니다…53대 중 18대 병원성 미생물", "product": "가습기 세척", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jHtHhHkU0q"},
+    {"date": "2026-12-23", "src": "shorts2", "title": "차은우 '활동 불가능'?…증권신고서 24억의 반전", "product": "차은우 포토카드", "kind": "검색", "cat": "연예·굿즈", "price": null, "code": "jHtKqZMXF6"},
+    {"date": "2026-12-23", "src": "reels", "title": "산타 위치 추적 5가지 — 크리스마스이브 산타 위치 추적", "product": "크리스마스 조명", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jHArsMixci"},
+    {"date": "2026-12-22", "src": "shorts1", "title": "수건 쉰내, 세제 더 넣어도 안 됩니다…원인은 '모락셀라' 균", "product": "탐사 100% 단일성분 과탄산소다 1kg", "kind": "상품", "cat": "살림·청소", "price": 3790, "code": "jFNTsGDxqS"},
+    {"date": "2026-12-22", "src": "shorts2", "title": "오늘 낮이 가장 짧습니다…해가 가장 빨리 지는 날은 아닙니다", "product": "햇반 동지팥죽 420g", "kind": "상품", "cat": "먹거리", "price": 2880, "code": "jFNZIzDqzk"},
+    {"date": "2026-12-22", "src": "reels", "title": "2027년 황금연휴 — 연차 2일로 9일 쉬는 법 5가지", "product": "탐사 2027 오피스 베이직 가로형 데스크 캘린더 260x210mm", "kind": "상품", "cat": "생활·문구", "price": 4390, "code": "jFU2gckN5g"},
+    {"date": "2026-12-22", "src": "blog", "title": "초미세먼지 나쁨…공기청정기 고르는 5가지, 표준사용면적·필터 등급·유지비부터", "product": "공기청정기", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jFTYqF3D7k"},
+    {"date": "2026-12-21", "src": "shorts1", "title": "니트 보풀, 손으로 뽑으면 커집니다…보풀제거기 쓰는 법", "product": "필립스 보풀제거기 GC-026", "kind": "상품", "cat": "살림·청소", "price": 9520, "code": "jD83DxpOz6"},
+    {"date": "2026-12-21", "src": "shorts2", "title": "45.52캐럿 다이아몬드가 우편으로 왔다…우표값은 2달러 44센트", "product": "정품 디 골드 천연 다이아몬드 목걸이", "kind": "상품", "cat": "연예·굿즈", "price": 39000, "code": "jD9aIwFIpU"},
+    {"date": "2026-12-21", "src": "reels", "title": "전기장판 켜고 잤다면 — 44도에서도 화상, 겨울 저온화상 5가지", "product": "엠비에프 24시간 절전형 타이머 콘센트 1구 MBF-TSW24A", "kind": "상품", "cat": "생활·문구", "price": 7890, "code": "jEferp9LPw"},
+    {"date": "2026-12-20", "src": "shorts1", "title": "패딩 세탁 후 뭉친 솜, 테니스공 2개로 살리는 법", "product": "건조기 볼", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jCt6gSMi6e"},
+    {"date": "2026-12-20", "src": "shorts2", "title": "웹예능 시상식에 배우 38명 총출동…주지훈도 '여기가 오스카'", "product": "연말 파티 용품", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jCt2yByeHc"},
+    {"date": "2026-12-20", "src": "reels", "title": "12월 31일 넘기면 끝 — 연말정산 막차 5가지", "product": "연말정산", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jCBuZpSa28"},
+    {"date": "2026-12-19", "src": "shorts1", "title": "뜨거운 물 금지…앞유리 성에 2분에 녹이는 법", "product": "자동차 성에 제거 스프레이", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jAOSAP9RCK"},
+    {"date": "2026-12-19", "src": "shorts2", "title": "모나리자를 훔친 건 루브르 직원…도난 덕에 더 유명해졌다", "product": "명화 퍼즐", "kind": "검색", "cat": "교양·취미", "price": null, "code": "jAP17poExw"},
+    {"date": "2026-12-19", "src": "reels", "title": "크리스마스 전 마지막 주말, 입장료 0원 서울 빛축제 5곳", "product": "핫팩", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jAWAh24Uiy"},
+    {"date": "2026-12-18", "src": "shorts1", "title": "얼음은 물보다 9% 큽니다…겨울 수도관이 터지는 이유", "product": "수도관 보온재", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jy9sGJu97Y"},
+    {"date": "2026-12-18", "src": "shorts2", "title": "26일 결혼식인데 이미 혼인신고…서인영의 반반 결혼", "product": "주얼리 세척기", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jy9uNhIIb6"},
+    {"date": "2026-12-18", "src": "reels", "title": "연휴 밤 아이가 열나면 — 응급실 말고 달빛어린이병원", "product": "한양 스피드 구급함 대형 19종세트 구급상자", "kind": "상품", "cat": "육아·아이", "price": 21980, "code": "jzhfT3rAJw"},
+    {"date": "2026-12-18", "src": "blog", "title": "아이 방 습도 40~60%…가습기 고를 때 꼭 보는 5가지, 틀기 전에 세척부터", "product": "가습기", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jzgItSI3Iy"},
+    {"date": "2026-12-17", "src": "shorts1", "title": "싱크대 냄새, 원인은 트랩입니다…물 한 컵이면 끝", "product": "배수구 거름망", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jxvDiuqNum"},
+    {"date": "2026-12-17", "src": "shorts2", "title": "6명이 숨진 농가, 범인은 그 집에서 사흘을 더 살았다", "product": "문열림센서", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jxvGtd9wYK"},
+    {"date": "2026-12-17", "src": "reels", "title": "크리스마스 선물 배송 마감표 — 24일에 부치면 28일에 도착합니다", "product": "메종드아야 크리스마스 선물 포장지 풀세트", "kind": "상품", "cat": "생활·문구", "price": 11800, "code": "jxCX9WFLxY"},
+    {"date": "2026-12-16", "src": "shorts1", "title": "창문 물방울, 그냥 두면 곰팡이 시작입니다", "product": "코멧 결로방지 물흡수 테이프 10cm x 5m", "kind": "상품", "cat": "겨울·방한", "price": 10740, "code": "jvPj9nrN5U"},
+    {"date": "2026-12-16", "src": "shorts2", "title": "잠옷이 똑같다는 글 하나로…김종현·이현주 열애 인정", "product": "뜨왈 빅사이즈 긴팔 원피스 파자마 홈웨어", "kind": "상품", "cat": "생활·문구", "price": 17900, "code": "jvPvmRHdqS"},
+    {"date": "2026-12-16", "src": "reels", "title": "겨울방학 무료 실내 5곳 — 무료인데 예약 없으면 못 들어갑니다", "product": "릴팡 포켓몬스터 앵커 원터치 어깨끈 물통 480ml", "kind": "상품", "cat": "육아·아이", "price": 6700, "code": "jvWWVoqobk"},
+    {"date": "2026-12-15", "src": "shorts1", "title": "영하 9도에선 소금이 멈춥니다…녹이는 얼음이 7분의 1", "product": "탐사 순도 74% 제설용 염화칼슘 10kg", "kind": "상품", "cat": "겨울·방한", "price": 8390, "code": "jubdT392qG"},
+    {"date": "2026-12-15", "src": "shorts2", "title": "1752년 9월 3일~13일은 없었다…영국이 지운 11일", "product": "탐사 2027 LUCKY 세로형 데스크 캘린더 225x170mm", "kind": "상품", "cat": "생활·문구", "price": 4390, "code": "jubgRrU65k"},
+    {"date": "2026-12-15", "src": "reels", "title": "안 찾으면 사라지는 내 돈 5가지", "product": "탐사 두꺼운 하드커버 만년형 가계부", "kind": "상품", "cat": "생활·문구", "price": 5690, "code": "juifACPOGO"}
+  ]
+};
