@@ -5,8 +5,11 @@
    kind = 상품 | 검색   · price = 게시 당시 원 가격(모르면 null)
 */
 window.PICKS_DATA = {
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   items: [
+    {"date": "2026-12-31", "src": "shorts1", "title": "인덕션 탄 자국, 수세미로 문지르면 흠집…전용 세정제 5분이면 지운다", "product": "인덕션 세정제", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jUKMtaal4K"},
+    {"date": "2026-12-31", "src": "shorts2", "title": "1904년 올림픽 마라톤 1등, 알고 보니 차를 타고…금메달 직전 들통", "product": "러닝화", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jUKUZrDlcq"},
+    {"date": "2026-12-31", "src": "reels", "title": "2027 설 연휴 기차표(KTX) 예매 — 1월 7~8일 교통약자 사전예매 · 1월 11~13일 일반예매", "product": "설 선물세트", "kind": "검색", "cat": "먹거리", "price": null, "code": "jUPCwgbObk"},
     {"date": "2026-12-30", "src": "shorts1", "title": "냉동실 성에, 칼로 긁으면 냉매 누설…불꽃만 튀어도 폭발 위험", "product": "아이스박스", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jS4vsdX7EO"},
     {"date": "2026-12-30", "src": "shorts2", "title": "배구여제 김연경, MBC 연예대상 대상…유재석 10번째 대상은 무산", "product": "배구공", "kind": "검색", "cat": "연예·굿즈", "price": null, "code": "jS4xVqbcrc"},
     {"date": "2026-12-30", "src": "reels", "title": "2027년 1월 1일 신정 여는 곳·닫는 곳 — 백화점 휴점 vs 대형마트·아울렛 영업시간", "product": "떡국떡", "kind": "검색", "cat": "먹거리", "price": null, "code": "jTcKdYHgjc"},
