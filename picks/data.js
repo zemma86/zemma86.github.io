@@ -5,8 +5,11 @@
    kind = 상품 | 검색   · price = 게시 당시 원 가격(모르면 null)
 */
 window.PICKS_DATA = {
-  updated: "2026-12-31",
+  updated: "2027-01-01",
   items: [
+    {"date": "2027-01-01", "src": "shorts1", "title": "샤워기 헤드 물줄기, 약해지면 락스 대신 식초물…1시간이면 뚫립니다", "product": "샤워기 헤드", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jWovIPpFEO"},
+    {"date": "2027-01-01", "src": "shorts2", "title": "새해가 1월 1일인 건 야누스 때문…로마 달력에서 1582년까지", "product": "2027 달력", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jWoy5suf8e"},
+    {"date": "2027-01-01", "src": "reels", "title": "2027년 1월 마감 달력 — 놓치면 돈 더 내거나 못 받는 날 6가지", "product": "2027년 달력", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jWunbq2A2u"},
     {"date": "2026-12-31", "src": "shorts1", "title": "인덕션 탄 자국, 수세미로 문지르면 흠집…전용 세정제 5분이면 지운다", "product": "인덕션 세정제", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jUKMtaal4K"},
     {"date": "2026-12-31", "src": "shorts2", "title": "1904년 올림픽 마라톤 1등, 알고 보니 차를 타고…금메달 직전 들통", "product": "러닝화", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jUKUZrDlcq"},
     {"date": "2026-12-31", "src": "reels", "title": "2027 설 연휴 기차표(KTX) 예매 — 1월 7~8일 교통약자 사전예매 · 1월 11~13일 일반예매", "product": "설 선물세트", "kind": "검색", "cat": "먹거리", "price": null, "code": "jUPCwgbObk"},
