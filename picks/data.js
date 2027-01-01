@@ -5,8 +5,11 @@
    kind = 상품 | 검색   · price = 게시 당시 원 가격(모르면 null)
 */
 window.PICKS_DATA = {
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   items: [
+    {"date": "2027-01-02", "src": "shorts1", "title": "레인지후드 필터 기름때, 과탄산소다 넣으면 알루미늄이 검게 변합니다", "product": "레인지후드 필터", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jX5bA8L0PQ"},
+    {"date": "2027-01-02", "src": "shorts2", "title": "트와이스 쯔위, 새해 첫날 손편지…개인 활동 시작·JYP와 결별설", "product": "트와이스 응원봉", "kind": "검색", "cat": "연예·굿즈", "price": null, "code": "jX5ep5b2Lk"},
+    {"date": "2027-01-02", "src": "reels", "title": "겨울 한파 난방비 폭탄 막는 보일러·실내 설정 꿀팁 5가지", "product": "가습기", "kind": "검색", "cat": "겨울·방한", "price": null, "code": "jX9kC2P73Q"},
     {"date": "2027-01-01", "src": "shorts1", "title": "샤워기 헤드 물줄기, 약해지면 락스 대신 식초물…1시간이면 뚫립니다", "product": "샤워기 헤드", "kind": "검색", "cat": "살림·청소", "price": null, "code": "jWovIPpFEO"},
     {"date": "2027-01-01", "src": "shorts2", "title": "새해가 1월 1일인 건 야누스 때문…로마 달력에서 1582년까지", "product": "2027 달력", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jWoy5suf8e"},
     {"date": "2027-01-01", "src": "reels", "title": "2027년 1월 마감 달력 — 놓치면 돈 더 내거나 못 받는 날 6가지", "product": "2027년 달력", "kind": "검색", "cat": "생활·문구", "price": null, "code": "jWunbq2A2u"},
